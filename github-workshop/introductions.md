@@ -5,18 +5,18 @@
 This file is Exercise 2 in the Git Good: Introduction to GitHub workshop. 
 
 ## Question: What is your favourite pizza topping?
-1.
-2.
-3.
-4.
-5.
-6.
-7.
-8.
-9.
-10.
-11.
-12.
+1. Jalapeños
+2.Pepperonis
+3.Sweetcorn
+4.Peppers
+5. Chicken
+6.Olives
+7.Cheese
+8. Chillies
+9.Red Onions
+10. Pesto
+11. Bbq base
+12.  
 13.
 14.
 15.
@@ -45,3 +45,4 @@ This file is Exercise 2 in the Git Good: Introduction to GitHub workshop.
 38.
 39.
 40.
+41.
